@@ -1,8 +1,8 @@
 There are 3 sources of documentation: this Wiki page, example mod, and XML file (see bellow).
 
 For external mods that want to register UUI buttons please look at the example mod: 
-* https://github.com/ssv2/Skylines.UnifiedUI/blob/master/ExampleMod/ExampleMod.cs#L79
-* https://github.com/ssv2/Skylines.UnifiedUI/blob/master/ExampleMod/UIKeymappingsPanel.cs#L27
+* https://github.com/ssv2/Skylines-UnifiedUI/blob/master/ExampleMod/ExampleMod.cs#L79
+* https://github.com/ssv2/Skylines-UnifiedUI/blob/master/ExampleMod/UIKeymappingsPanel.cs#L27
 
 If needed, please contact me on discord to ask about your specific use case.
 
@@ -30,12 +30,12 @@ var button = UUIHelpers.RegisterToolButton(
 #### How hotkeys work in the example above:
 - pressing the ActivationHotkey enables your mod (your mod should not handle the hotkey anymore).
 - if your tool is active, UUI will prevent other mods from using their `activationKey` if it collides with your `In tool HotKey`
-- HotKeys may be modified in UUI, so don't forget to add the following line: [UIKeymappingsPanel.cs:27](https://github.com/ssv2/Skylines.UnifiedUI/blob/master/ExampleMod/UIKeymappingsPanel.cs#L27)
+- HotKeys may be modified in UUI, so don't forget to add the following line: [UIKeymappingsPanel.cs:27](https://github.com/ssv2/Skylines-UnifiedUI/blob/master/ExampleMod/UIKeymappingsPanel.cs#L27)
 
 # Update Keybind 
 
 User may change keybind inside UUI settings to resolve hotkey conflict with another mod. Therefore your code needs to update the keybind text when this happens. Use this code:
-https://github.com/ssv2/Skylines.UnifiedUI/blob/master/ExampleMod/UIKeymappingsPanel.cs#L27
+https://github.com/ssv2/Skylines-UnifiedUI/blob/master/ExampleMod/UIKeymappingsPanel.cs#L27
 
 
 # Register Custom Button:
