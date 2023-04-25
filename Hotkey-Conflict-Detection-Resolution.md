@@ -1,4 +1,4 @@
-UUI tries to resolve or at least detect hot key conflicts between different mods. see [UUIHotkeys.cs](https://github.com/ssv2/Skylines.UnifiedUI/blob/master/UnifiedUILib/Helpers/UUIHotkeys.cs)
+UUI tries to resolve or at least detect hot key conflicts between different mods. see [UUIHotkeys.cs](https://github.com/ssv2/Skylines-UnifiedUI/blob/master/UnifiedUILib/Helpers/UUIHotkeys.cs)
 
 # Definitions
 ### Activation hotkeys
